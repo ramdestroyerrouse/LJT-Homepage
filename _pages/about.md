@@ -8,7 +8,7 @@ redirect_from:
 excerpt: "First-year PhD candidate at HKUST NLP Group. Research focuses on natural language processing and machine learning."
 ---
 
-Junteng Liu is a first-year PhD candidate at HKUST NLP Group. His research focuses on natural language processing and machine learning.
+Junteng Liu is a first-year PhD candidate at HKUST NLP Group. The research focus is natural language processing and machine learning.
 
 ## Contact
 
