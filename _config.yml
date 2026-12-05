@@ -64,10 +64,10 @@ author:
 publication_category:
   books:
     title: 'Books'
-  conferences:
-    title: 'Conference Papers'
   manuscripts:
     title: 'Preprints'
+  conferences:
+    title: 'Conference Papers'
 
 teaser:
 breadcrumbs: false
